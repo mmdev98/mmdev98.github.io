@@ -12,7 +12,7 @@ development, focused on scalability, maintainability, and developer experience.
 mmdev98@github:~$ ls skills/
 languages/    Typescript, Rust
 frontend/     React, Next.js, Base UI, Tailwind CSS
-backend/      Rust, Node.js
+backend/      Rust, Laravel Rust, Node.js
 runtimes/     Node.js, Deno
 tooling/      IntelliJ IDEA, Docker, Git, GitHub Actions
 
